@@ -23,6 +23,21 @@ Before ops, I built things with Java, Spring Boot, JavaScript and Angular. That'
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
+## Notes and projects
+Reference notes and small tools from my day-to-day work. All generic, no company material.
+
+| Topic | What's in it |
+|---|---|
+| [kubernetes-notes](https://github.com/ertugrulgaripardic/kubernetes-notes) | Core objects, probes, resources, example manifests |
+| [linux-notes](https://github.com/ertugrulgaripardic/linux-notes) | systemd, logs, permissions, troubleshooting |
+| [grafana-notes](https://github.com/ertugrulgaripardic/grafana-notes) | Dashboard design, PromQL cheatsheet, example dashboard |
+| [sql-notes](https://github.com/ertugrulgaripardic/sql-notes) | Schema, joins, window functions, execution plans |
+| [azure-notes](https://github.com/ertugrulgaripardic/azure-notes) | Azure fundamentals and Azure CLI cheatsheet |
+| [python-notes](https://github.com/ertugrulgaripardic/python-notes) | Log summary and HTTP health check scripts |
+| [bash-notes](https://github.com/ertugrulgaripardic/bash-notes) | Bash habits, disk check and log counting scripts |
+| [windows-notes](https://github.com/ertugrulgaripardic/windows-notes) | Windows Server and PowerShell cheatsheet |
+| [ops-playbook](https://github.com/ertugrulgaripardic/ops-playbook) | kubectl, Linux, PostgreSQL and Prometheus alert examples |
+
 ## Lately
 - 🔔 Designing alerts that wake people up only when they should: severity tiers, inhibition rules, clear descriptions
 - 📈 Reading slow queries and dashboards more than I'd like to admit
