@@ -28,6 +28,7 @@ Reference notes and small tools from my day-to-day work. All generic, no company
 
 | Topic | What's in it |
 |---|---|
+| [cicd-demo](https://github.com/ertugrulgaripardic/cicd-demo) | CI/CD pipeline: test, Docker build, GHCR push, Kubernetes deploy, smoke test, rollback (GitHub Actions) |
 | [kubernetes-notes](https://github.com/ertugrulgaripardic/kubernetes-notes) | Core objects, probes, resources, example manifests |
 | [linux-notes](https://github.com/ertugrulgaripardic/linux-notes) | systemd, logs, permissions, troubleshooting |
 | [grafana-notes](https://github.com/ertugrulgaripardic/grafana-notes) | Dashboard design, PromQL cheatsheet, example dashboard |
