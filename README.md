@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Ertuğrul 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=520&lines=Application+Operations+Engineer;Keeping+production+boring+and+reliable;Alerts%2C+dashboards%2C+deployments" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=520&lines=Application+Operations+Engineer;Keeping+production+boring+and+reliable;Alerts%2C+dashboards%2C+deployments" alt="typing intro" /><br><a href="https://ertugrulgaripardic.github.io/">🌐 ertugrulgaripardic.github.io</a>
 </p>
 
 ## About me
@@ -45,6 +45,6 @@ Reference notes and small tools from my day-to-day work. All generic, no company
 - 🧭 Interested in SRE practices
 
 ## Where to find me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ertugrulgaripardic)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ertugrulgaripardic) [![Portfolio](https://img.shields.io/badge/Portfolio-C8A25A?style=for-the-badge&logo=githubpages&logoColor=white)](https://ertugrulgaripardic.github.io/)
 
 <sub>Most of my day-to-day work lives in private repositories, so this contribution graph stays quiet.</sub>
